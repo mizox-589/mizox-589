@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=175&section=header&text=Hamza%20Alhyane&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Information%20Systems%20Engineering%20Student%20%7C%20Full-Stack%20%26%20QA&descSize=16&descColor=CBD5E1&descAlignY=62" width="100%" alt="Hamza Alhyane Header Banner" />
-</div>
+
 
 <p align="center">
   <a href="https://github.com/mizox-589"><img src="https://img.shields.io/badge/GitHub-mizox--589-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
