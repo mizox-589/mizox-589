@@ -81,14 +81,7 @@ I enjoy turning complex requirements into well-structured software, continuously
 
 ---
 
-## GitHub Statistics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mizox-589&show_icons=true&bg_color=0F172A&title_color=60A5FA&text_color=E2E8F0&icon_color=3B82F6&border_color=1E293B&hide_border=false" height="165" alt="GitHub Stats for mizox-589" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mizox-589&layout=compact&bg_color=0F172A&title_color=60A5FA&text_color=E2E8F0&border_color=1E293B&hide_border=false" height="165" alt="Top Languages for mizox-589" />
-</div>
-
----
 
 ## Career Goals
 
